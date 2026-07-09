@@ -9,6 +9,8 @@
 - Exploring cutting-edge technologies
 - Open Source Contributor
 
+My Resume (JP/EN) is here👉 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/fla9ua/resume)
+
 ## ⌨️Service
 ### Address to Zip(For Japan use)
 https://addresstozip.jp
@@ -36,8 +38,6 @@ VSCode extension for YAML visualization and editing
 [![GitHub Stars](https://img.shields.io/github/stars/fla9ua/vscode-yaml-preview-ui?style=social)](https://github.com/fla9ua/vscode-yaml-preview-ui)  
 
 ## 🛠️ Skills & Technologies
-
-My Resume is here👉 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/fla9ua/resume)
 
 <img alt="Tech Stack" src="https://skillicons.dev/icons?theme=dark&perline=7&i=html,css,js,jquery,php,python,laravel,fastapi,docker,git,github,aws,azure,postgres,postman,vscode,windows,linux" />
 
