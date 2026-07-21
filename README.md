@@ -15,6 +15,9 @@ My Resume (JP/EN) is here👉 [![GitHub Repository](https://img.shields.io/badge
 ### Address to Zip(For Japan use)
 https://addresstozip.jp
 
+### Light ChatBot with MCP 
+https://litefaq.com
+
 ## 🔧 OSS
 
 ### dango-pack
