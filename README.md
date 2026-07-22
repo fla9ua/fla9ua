@@ -18,6 +18,9 @@ https://addresstozip.jp
 ### Light ChatBot with MCP 
 https://litefaq.com
 
+### RecapTeam(Team daily report SaaS) 
+https://recapteam.jp
+
 ## 🔧 OSS
 
 ### dango-pack
