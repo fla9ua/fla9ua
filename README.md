@@ -5,38 +5,61 @@
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Hi there
 
-- Backend Engineer passionate about LLM/AI
-- Exploring cutting-edge technologies
-- Open Source Contributor
+Backend Engineer from Japan 🇯🇵
 
-My Resume (JP/EN) is here👉 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/fla9ua/resume)
+Building AI-powered applications, backend systems and OSS.
 
-## ⌨️Service
-### Address to Zip(For Japan use)
-https://addresstozip.jp
+- 💼 Backend Engineer (PHP/Laravel)
 
-### Light ChatBot with MCP 
-https://litefaq.com
+- 🤖 LLM / AI (Azure OpenAI, LangChain)
 
-### RecapTeam(Team daily report SaaS) 
-https://recapteam.jp
+- ☁️ AWS / Cloudflare
+
+- 🚀 OSS & SaaS Development
+
+📄 **Resume:** https://github.com/fla9ua/resume
+
+## 🚀 Featured Projects
+
+### 📮 AddressToZip
+
+Address to ZIP code search service for Japan.
+
+🌐 https://addresstozip.jp
+
+---
+
+### 🤖 LiteFAQ
+
+AI-powered FAQ Chatbot with MCP support.
+
+🌐 https://litefaq.com
+
+---
+
+### 📝 RecapTeam
+
+AI-powered daily report SaaS for teams.
+
+🌐 https://recapteam.jp
 
 ## 🔧 OSS
 
 ### dango-pack
-Agent-skills for Japan　  
+
+Reusable Agent Skills framework for Claude Code.  
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/fla9ua/dango-pack)
 [![GitHub Stars](https://img.shields.io/github/stars/fla9ua/dango-pack?style=social)](https://github.com/fla9ua/dango-pack)  
 
 ### markdown-to-mrkdwn
-Markdown to Slack mrkdwn conversion library  
+Python library for converting Markdown into Slack mrkdwn.  
 [![PyPI Version](https://img.shields.io/pypi/v/markdown-to-mrkdwn.svg?style=flat-square&logo=python&logoColor=white)](https://pypi.org/project/markdown-to-mrkdwn/)
 [![PyPI Downloads](https://static.pepy.tech/badge/markdown-to-mrkdwn)](https://pepy.tech/projects/markdown-to-mrkdwn)
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/fla9ua/markdown_to_mrkdwn)
 [![GitHub Stars](https://img.shields.io/github/stars/fla9ua/markdown_to_mrkdwn?style=social)](https://github.com/fla9ua/markdown_to_mrkdwn)  
 
 ### vscode-yaml-preview-ui
-VSCode extension for YAML visualization and editing  
+Visual Studio Code extension for YAML visualization and editing.  
 [![VS Code Marketplace Version](https://img.shields.io/visual-studio-marketplace/v/fla9ua.yaml-preview-ui?logo=visualstudiocode&label=YAML%20Preview%20UI)](https://marketplace.visualstudio.com/items?itemName=fla9ua.yaml-preview-ui)
 [![VS Code Marketplace Installs](https://img.shields.io/visual-studio-marketplace/i/fla9ua.yaml-preview-ui)](https://marketplace.visualstudio.com/items?itemName=fla9ua.yaml-preview-ui)
 [![VS Code Marketplace Rating](https://img.shields.io/visual-studio-marketplace/r/fla9ua.yaml-preview-ui)](https://marketplace.visualstudio.com/items?itemName=fla9ua.yaml-preview-ui)
@@ -45,10 +68,32 @@ VSCode extension for YAML visualization and editing
 
 ## 🛠️ Skills & Technologies
 
-<img alt="Tech Stack" src="https://skillicons.dev/icons?theme=dark&perline=7&i=html,css,js,jquery,php,python,laravel,fastapi,docker,git,github,aws,azure,postgres,postman,vscode,windows,linux" />
+<img alt="Tech Stack" src="https://skillicons.dev/icons?theme=dark&perline=7&i=html,css,js,php,python,laravel,fastapi,docker,git,github,aws,azure,cloudflare,postgres,supabase,postman,vscode,windows,linux" />
 
 ## 🌐 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/2b3894266)
 [![Twitter](https://img.shields.io/badge/Twitter-black?style=flat-square&logo=x)](https://x.com/fla9ua)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:fla9ua+github@gmail.com)
+
+## 🎯 Currently Working On
+
+- AI SaaS
+
+- OSS
+
+- Cloud Native Applications
+
+- LLM Agent Development
+
+## 📈 Highlights
+
+- 💼 4+ years Backend Engineer
+
+- 🤖 AI Product Development
+
+- 🌐 Multiple production services
+
+- 📦 Open Source Maintainer
+
+- ☁️ Cloudflare / AWS
