@@ -72,8 +72,10 @@ Visual Studio Code extension for YAML visualization and editing.
 
 ## 🌐 Connect
 
+[![GitHub](https://img.shields.io/badge/GitHub-fla9ua-black?style=flat-square&logo=github)](https://github.com/fla9ua)
+[![Qiita](https://img.shields.io/badge/Qiita-fla9ua-55C500?style=flat-square&logo=qiita&logoColor=white)](https://qiita.com/fla9ua)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/2b3894266)
-[![Twitter](https://img.shields.io/badge/Twitter-black?style=flat-square&logo=x)](https://x.com/fla9ua)
+[![Twitter](https://img.shields.io/badge/X-@fla9ua-black?style=flat-square&logo=x)](https://x.com/fla9ua)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:fla9ua+github@gmail.com)
 
 ## 🎯 Currently Working On
