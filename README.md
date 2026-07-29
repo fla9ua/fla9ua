@@ -27,15 +27,11 @@ Address to ZIP code search service for Japan.
 
 🌐 https://addresstozip.jp
 
----
-
 ### 🤖 LiteFAQ
 
 AI-powered FAQ Chatbot with MCP support.
 
 🌐 https://litefaq.com
-
----
 
 ### 📝 RecapTeam
 
