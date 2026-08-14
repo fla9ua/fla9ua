@@ -33,12 +33,6 @@ AI-powered FAQ Chatbot with MCP support.
 
 🌐 https://litefaq.com
 
-### 📝 RecapTeam
-
-AI-powered daily report SaaS for teams.
-
-🌐 https://recapteam.jp
-
 ## 🔧 OSS
 
 ### dango-pack
