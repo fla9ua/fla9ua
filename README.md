@@ -19,14 +19,6 @@ Building AI-powered applications, backend systems and OSS.
 
 📄 **Resume:** https://github.com/fla9ua/resume
 
-## 🚀 Featured Projects
-
-### 📮 AddressToZip
-
-Address to ZIP code search service for Japan.
-
-🌐 https://addresstozip.jp
-
 ## 🔧 OSS
 
 ### dango-pack
