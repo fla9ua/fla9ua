@@ -21,6 +21,12 @@ Building AI-powered applications, backend systems and OSS.
 
 ## 🔧 OSS
 
+### Banto
+
+Claude Code plugin that puts Claude in the project manager's seat: it splits your request into GitHub issues, hands them to subagents, reviews and merges, and shows progress and estimated cost on a local dashboard.  
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/fla9ua/banto)
+[![GitHub Stars](https://img.shields.io/github/stars/fla9ua/banto?style=social)](https://github.com/fla9ua/banto)  
+
 ### dango-pack
 
 Reusable Agent Skills framework for Claude Code.  
