@@ -19,13 +19,15 @@ Building AI-powered applications, backend systems and OSS.
 
 📄 **Resume:** https://github.com/fla9ua/resume
 
-## 🔧 OSS
+## 📱 Apps
 
 ### Tohamap
 
 Android app that automatically colours every municipality you pass through on a map — all 1,741 municipalities in Japan, with completion rates, routes and trip summaries. Currently recruiting closed-test participants.
 
 https://tohamap.fla9ua.workers.dev/
+
+## 🔧 OSS
 
 ###Banto
 
