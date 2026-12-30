@@ -29,7 +29,7 @@ https://tohamap.fla9ua.workers.dev/
 
 ## 🔧 OSS
 
-###Banto
+### Banto
 
 Claude Code plugin that puts Claude in the project manager's seat: it splits your request into GitHub issues, hands them to subagents, reviews and merges, and shows progress and estimated cost on a local dashboard.  
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/fla9ua/banto)
